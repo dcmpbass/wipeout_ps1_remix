@@ -1,10 +1,10 @@
 # Progress
 
-Captured 2026-12-14T06:39:30.266054+00:00.
+Captured 2026-12-19T03:21:44.068835+00:00.
 
 | Target | Matched / total function rows | Matched / total recorded bytes |
 | --- | --- | --- |
-| scus-94301 | 300 / 1,157 | 25,140 / 505,256 |
+| scus-94301 | 312 / 1,157 | 26,032 / 505,256 |
 
 Counts are stored function rows and sums of size, including libraries, imported records, duplicates and parent/funclet records where present. They are not whole-binary completion. No fresh compile, complete build or gameplay verification was performed.
 

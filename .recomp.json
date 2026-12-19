@@ -5,7 +5,7 @@
   "project": "wipeout_ps1_remix",
   "status": "exploring",
   "approach": "Recover readable source and compare compiled functions against the original program.",
-  "notes": "Snapshot 2026-12-14: 300/1,157 rows marked matched; 25,140/505,256 recorded bytes (4.98%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
+  "notes": "Snapshot 2026-12-19: 312/1,157 rows marked matched; 26,032/505,256 recorded bytes (5.15%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
   "$schema": "https://recomp.fyi/schema/v1.json",
   "x-draft-version": "v1.02",
   "x-publication-approved": true,
@@ -16,11 +16,11 @@
     "sha1": "44e6dd05c520fd700e59fbc60960f789ad118f58"
   },
   "x-board-progress": {
-    "captured_utc": "2026-12-14T06:39:30.266054+00:00",
+    "captured_utc": "2026-12-19T03:21:44.068835+00:00",
     "functions": 1157,
-    "matched_functions": 300,
+    "matched_functions": 312,
     "bytes": 505256,
-    "matched_bytes": 25140,
+    "matched_bytes": 26032,
     "unknown_or_invalid_sizes": 0,
     "missing_addresses": 0,
     "matched_with_nonzero_best_score": 0,
